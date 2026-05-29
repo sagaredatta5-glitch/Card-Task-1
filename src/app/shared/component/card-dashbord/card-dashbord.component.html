@@ -1,0 +1,18 @@
+
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-6 offset-2">
+            <app-card-form
+            [getcardobj]="getcardedit"
+            (emitadd)="onaddcard($event)"
+            (emitupdate)="onupdate($event)"
+            > </app-card-form>
+        </div>
+    </div>
+            <app-card-list
+            (emitedit)="onedit($event)"
+            (emitremove)="onremove($event)"
+            [getcarddata]="cardarry"
+            > </app-card-list>
+    </div>

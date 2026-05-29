@@ -1,0 +1,28 @@
+
+
+<div class="row">
+    <div class="col-md-4"  *ngFor="let card of getcarddata">
+    <div class="card">
+    <div class="card-header">
+       {{card.title}}
+    </div>
+    <div class="card-body">
+        {{card.content}}
+    </div>
+    <div class="card-footer">
+      <div class=" d-flex justify-content-between">
+        <button
+        (click)="onedit(card)"
+        mat-mini-fab color="primary">
+          <mat-icon>edit</mat-icon>
+        </button>
+        <button
+        (click)="onremove(card.id)"
+        mat-mini-fab color="warn">
+          <mat-icon>delete</mat-icon>
+        </button>
+      </div>
+    </div>
+</div>
+</div>
+</div>
